@@ -1,0 +1,7 @@
+{
+  "uuid": "monitor-toggle@local",
+  "name": "Monitor Toggle",
+  "description": "Escolha 1 ou 2 monitores pela barra de cima.",
+  "shell-version": ["50"],
+  "version": 1
+}
