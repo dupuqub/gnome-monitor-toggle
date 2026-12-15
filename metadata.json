@@ -1,7 +1,12 @@
 {
   "uuid": "monitor-toggle@local",
   "name": "Monitor Toggle",
-  "description": "Escolha 1 ou 2 monitores pela barra de cima.",
-  "shell-version": ["50"],
-  "version": 1
+  "description": "Switch between one and two monitors from the top bar.",
+  "shell-version": [
+    "48",
+    "49",
+    "50"
+  ],
+  "version": 1,
+  "url": "https://github.com/dupuqub/gnome-monitor-toggle"
 }

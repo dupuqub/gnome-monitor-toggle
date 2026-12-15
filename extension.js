@@ -22,11 +22,11 @@ class Indicator extends PanelMenu.Button {
             style_class: 'system-status-icon',
         }));
 
-        this._one = new PopupMenu.PopupMenuItem('1 monitor (jogo)');
+        this._one = new PopupMenu.PopupMenuItem('One monitor');
         this._one.connect('activate', () => this._run(ONE_MONITOR));
         this.menu.addMenuItem(this._one);
 
-        this._two = new PopupMenu.PopupMenuItem('2 monitores');
+        this._two = new PopupMenu.PopupMenuItem('Two monitors');
         this._two.connect('activate', () => this._run(TWO_MONITORS));
         this.menu.addMenuItem(this._two);
 
@@ -51,7 +51,7 @@ class Indicator extends PanelMenu.Button {
                 try {
                     const [, , stderr] = p.communicate_utf8_finish(res);
                     if (!p.get_successful())
-                        Main.notifyError('Monitor Toggle', stderr || 'gdctl falhou');
+                        Main.notifyError('Monitor Toggle', stderr || 'gdctl failed');
                 } catch (e) {
                     Main.notifyError('Monitor Toggle', e.message);
                 }
